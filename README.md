@@ -12,7 +12,7 @@ At Geomatys, I am responsible for managing, maintaining, and automating our **hy
 *   **Orchestration & Hybrid Cloud:** Managing and maintaining our **Kubernetes** clusters across physical environments and secure **sovereign cloud** platforms to ensure scalable, compliant, and reliable deployments.
 *   **Bare-Metal Infrastructure:** Handling physical infrastructure on-premise, from provisioning and maintaining **servers** to configuring **routers, switches**, and managing full network topologies.
 
-Deeply interested in low-level systems and networking, I love building things from scratch and **contributing to open-source software**. I am currently co-developing [**Barenetes**](https://github.com/do-2k25-28/Barenetes), a custom container orchestrator written in **Rust** to better understand the core mechanics of containerization and Linux internals.
+Deeply interested in low-level systems and networking, I love building things from scratch and **contributing to open-source software**. I am currently contributing to [**Matte**](https://github.com/RichardDorian/Matte), a small Linux operating system for TV boxes with its own init and services written in **Rust**, and I maintain its [**Jellyfin app**](https://github.com/DimMarr/matte-jellyfin).
 
 - 💼 **Current Role:** DevOps & Systems Apprentice at Geomatys.
 - 🎓 **Education:** Engineering Degree at Polytech Montpellier (DevOps & Systems).
@@ -22,11 +22,16 @@ Deeply interested in low-level systems and networking, I love building things fr
 
 ---
 
-## 🏗️ Featured Project
+## 🏗️ Featured Projects
 
-### 🦀 [Barenetes](https://github.com/do-2k25-28/Barenetes)
-A lightweight container orchestrator written in **Rust** designed to explore the low-level mechanics of containerization, system calls, and networking.
-*   **Key concepts:** Linux cgroups/namespaces, container runtimes, custom networking, and systems programming.
+### 📺 [Matte](https://github.com/RichardDorian/Matte)
+A small Linux operating system that turns a mini PC or a Raspberry Pi into a TV box, created by [Richard Dorian](https://github.com/RichardDorian). No systemd, no X11 or Wayland, no PipeWire: a custom kernel, its own init and a handful of **Rust** services.
+*   **My contributions:** the App Store, the Matte brand and interface palette, hardware support (Wi-Fi firmware, boot, audio), and system settings and diagnostics.
+*   **Key concepts:** embedded Linux, init and service supervision, KMS, ALSA, sandboxed apps, and systems programming.
+
+### 🎬 [Jellyfin for Matte](https://github.com/DimMarr/matte-jellyfin)
+The Jellyfin app for Matte, which I created and maintain: browse your own server's films and shows, and play them with the system player at their own refresh rate and in HDR.
+*   **Key concepts:** **Rust**, Slint UI, sandboxed app shipped as a signed OCI image, and automated releases.
 
 ---
 
